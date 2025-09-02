@@ -8,8 +8,6 @@
 <body>
   <h1>Comandas</h1>
 
-  <ul id="comandas-list"></ul>
-
   <h2>Añadir nueva comanda</h2>
   <form id="comanda-form">
     <input type="text" id="mesa" placeholder="mesa" required />
@@ -17,7 +15,10 @@
     <button type="submit">Añadir</button>
   </form>
 
-<script src="renderer.js"></script>
-  
+  <!-- IMPORTANTE: botón FUERA del <form> y con type="button" -->
+  <p><button id="ver-comandas" type="button">Ver comandas</button></p>
+
+  <script src="renderer.js"></script>
 </body>
 </html>
+
